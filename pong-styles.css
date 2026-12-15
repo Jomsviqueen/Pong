@@ -13,13 +13,6 @@ body {
   background-image: url("https://64.media.tumblr.com/f9016fb90c6e0cb9bec9a2eb8f3628cd/829eb64791225784-e7/s1280x1920/6e91f32889d5f2f7ac1e8c4ece7988b4c1c23193.gifv");
   background-size: cover;
 }
-
-#audio {
-  <audio controls loop muted>
-  <source src="06. Emotion Theme (BW).mp3" type="audio/mp3">
-</audio>
-
-}
   
 #left-paddle {
   background-color: pink;
@@ -28,10 +21,8 @@ body {
 }
 
 #right-paddle {
-  background-color: purple;
-  right: 10px;
- 
-  
+  background-color: dark purple;
+  right: 10px;  
 }
 
 #instructions {
