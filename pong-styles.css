@@ -15,9 +15,11 @@ body {
 }
 
 #audio {
-  <audio controls autoplay loop muted>
-  <source src="06. Emotion Theme (BW).mp3" type="audio/mp3">
-  </audio>
+  <audio controls loop muted>
+  <source src="a06. Emotion Theme (BW).mp3" type="audio/mp3">
+  Your browser does not support the audio element.
+</audio>
+
   }
   
 #left-paddle {
