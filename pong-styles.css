@@ -1,7 +1,4 @@
-/*This file mostly controls the visually look of the game.
-Some properties like position and size get set by the game
-Feel free to play with things like color or font
-*/
+
 
 html,
 body {
@@ -10,21 +7,21 @@ body {
 }
 #game {
   margin: 4px;
-  border: 5px solid black;
+  border: 5px light blue;
   left: 0;
   position: absolute;
-  background-image: url("neuro.png");
+  background-image: url("https://64.media.tumblr.com/f9016fb90c6e0cb9bec9a2eb8f3628cd/829eb64791225784-e7/s1280x1920/6e91f32889d5f2f7ac1e8c4ece7988b4c1c23193.gifv");
   background-size: cover;
 }
 
 #left-paddle {
-  background-color: yellow;
+  background-color: pink;
   left: 10px;
   height: 25px;
 }
 
 #right-paddle {
-  background-color: black;
+  background-color: purple;
   right: 10px;
  
   
@@ -88,7 +85,7 @@ body {
   display: block;
   position: absolute;
   font-family: Arial, Helvetica, sans-serif;
-  color: red;
+  color: white;
   top: 0;
 }
 
