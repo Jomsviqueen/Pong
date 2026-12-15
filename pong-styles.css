@@ -16,11 +16,10 @@ body {
 
 #audio {
   <audio controls loop muted>
-  <source src="a06. Emotion Theme (BW).mp3" type="audio/mp3">
-  Your browser does not support the audio element.
+  <source src="06. Emotion Theme (BW).mp3" type="audio/mp3">
 </audio>
 
-  }
+}
   
 #left-paddle {
   background-color: pink;
