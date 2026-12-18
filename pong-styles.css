@@ -6,16 +6,21 @@ body {
   margin: 0;
 }
 #game {
+  width: 600px;
+  height: 900px;
   margin: 4px;
   border: 5px light blue;
   left: 0;
   position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   background-image: url("https://64.media.tumblr.com/f9016fb90c6e0cb9bec9a2eb8f3628cd/829eb64791225784-e7/s1280x1920/6e91f32889d5f2f7ac1e8c4ece7988b4c1c23193.gifv");
   background-size: 100% 100%;
 }
   
 #left-paddle {
-  background-color: pink;
+  background-color: hot pink;
   left: 10px;
   height: 25px;
 }
