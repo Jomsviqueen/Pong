@@ -11,7 +11,7 @@ body {
   left: 0;
   position: absolute;
   background-image: url("https://64.media.tumblr.com/f9016fb90c6e0cb9bec9a2eb8f3628cd/829eb64791225784-e7/s1280x1920/6e91f32889d5f2f7ac1e8c4ece7988b4c1c23193.gifv");
-  background-size: cover;
+  background-size: 100% 100%;
 }
   
 #left-paddle {
